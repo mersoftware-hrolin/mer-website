@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Mer Software ready products for ITSM, inventory, 3D manufacturing, and ERP payment integration." />
+    <title>Ready Products | Mer Software</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header inner-header" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="Mer Software home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 31V11l14 12 14-12v20"/><path d="M7 31h28"/></svg></span><span>Mer<span>Software</span></span></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation"><span class="sr-only">Toggle navigation</span><span></span><span></span><span></span></button>
+        <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="index.html#about">About</a><a href="products.html" class="active">Products</a><a href="services.html">Services</a><a href="index.html#contact" class="nav-cta">Get in touch</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="inner-hero products-hero">
+        <div class="container">
+          <p class="eyebrow"><span></span> Ready products</p>
+          <h1>Software for <em>focused business needs.</em></h1>
+          <p>Explore Mer Software products built for service management, retail operations, 3D manufacturing, and ERP payment integration.</p>
+        </div>
+      </section>
+
+      <section class="detail-page">
+        <div class="container product-detail-grid">
+          <article class="product-detail" id="itsm">
+            <div class="product-detail-top"><span>Product · 01</span><b>ITSM</b></div>
+            <h2>ITSM</h2>
+            <p>Mer Software’s help desk portal for organizing support work, change activity, and operational knowledge.</p>
+            <h3>Documented capabilities</h3>
+            <ul><li>Task management and lesson-learned cards</li><li>Change request and approval workflows</li><li>Real-time direct and group chat using SignalR</li><li>Chat read status, threading, and attachment support</li></ul>
+            <p class="tech-line">Technology: ASP.NET Core Blazor · SignalR · SQL Server</p>
+          </article>
+
+          <article class="product-detail" id="inventory">
+            <div class="product-detail-top"><span>Product · 02</span><b>Retail operations</b></div>
+            <h2>Order and Inventory Management</h2>
+            <p>A web and mobile solution for inventory management and in-store operations.</p>
+            <h3>Documented capabilities</h3>
+            <ul><li>Product, inventory, sales, purchasing, supplier, and payment management</li><li>Stock counts, discrepancy tracking, and Excel imports</li><li>Barcode scanning and printable product barcode labels</li><li>Dashboard and reporting for sales and inventory</li></ul>
+            <p class="tech-line">Technology: ASP.NET Core 8 · Blazor Server · .NET MAUI · SQL Server</p>
+          </article>
+
+          <article class="product-detail" id="workshop">
+            <div class="product-detail-top"><span>Product · 03</span><b>Manufacturing</b></div>
+            <h2>3D Workshop and Manufacturing System</h2>
+            <p>Collectra3D is a Blazor application for 3D-printer businesses, covering materials, products, recipes, production, and customer orders.</p>
+            <h3>Documented capabilities</h3>
+            <ul><li>Materials, products, recipes, and production management</li><li>Customer orders and sales workflows</li><li>Reports and file attachments for products and orders</li><li>SQL Server-backed application with EF Core</li></ul>
+            <p class="tech-line">Technology: ASP.NET Core 10 · Blazor Server · EF Core · SQL Server</p>
+          </article>
+
+          <article class="product-detail" id="bulut">
+            <div class="product-detail-top"><span>Product · 04</span><b>ERP integration</b></div>
+            <h2>Bulut Tahsilat Integration</h2>
+            <p>An integration application that connects ERP systems with the Bulut Tahsilat SOAP payment service.</p>
+            <h3>Documented capabilities</h3>
+            <ul><li>Bank payments, POS payments, sub-firms, balances, and VPos data</li><li>SOAP operations for service data and selected updates</li><li>Local SQL Server storage and synchronization</li><li>Authenticated Blazor interface with role-based access and service call logs</li></ul>
+            <p class="tech-line">Technology: .NET 10 · Blazor Server · EF Core · SQL Server · SOAP</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="detail-cta">
+        <div class="container">
+          <p class="section-kicker">Product inquiry</p>
+          <h2>Find the right solution<br /><em>for your operation.</em></h2>
+          <a class="button button-primary" href="index.html#contact">Contact Mer Software <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 31V11l14 12 14-12v20"/><path d="M7 31h28"/></svg></span><span>Mer<span>Software</span></span></a>
+        <nav aria-label="Footer navigation"><a href="index.html#about">About</a><a href="products.html">Products</a><a href="services.html">Services</a><a href="index.html#contact">Contact</a></nav>
+        <a class="back-top" href="#top" aria-label="Back to top">↑</a>
+      </div>
+      <div class="container footer-bottom"><p>© <span id="year"></span> Mer Software. All rights reserved.</p><p>Placeholder company details · Replace before publication</p></div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

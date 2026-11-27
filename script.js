@@ -38,19 +38,4 @@ const updateActiveLink = () => {
 window.addEventListener("scroll", updateActiveLink, { passive: true });
 updateActiveLink();
 
-const form = document.querySelector("#contact-form");
-const formStatus = form.querySelector(".form-status");
-
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-  if (!form.checkValidity()) {
-    formStatus.textContent = "Please complete all required fields with valid information.";
-    form.reportValidity();
-    return;
-  }
-
-  formStatus.textContent = "Thanks — your message is ready to send. Connect this demo form to an endpoint before launch.";
-  form.reset();
-});
-
 document.querySelector("#year").textContent = new Date().getFullYear();

@@ -143,8 +143,6 @@ h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 4vw, 58px); line
 .featured .product-icon { border-color: rgba(255,255,255,.15); }.product-icon svg { width: 38px; fill: none; stroke: var(--green); stroke-width: 1.5; }
 .card-label { color: #97a198; text-transform: uppercase; letter-spacing: 1.5px; font-size: 9px; }.product-card h3 { font-family: "Manrope"; font-size: 25px; margin: 12px 0 10px; }.product-card p { color: var(--muted); line-height: 1.65; font-size: 14px; margin: 0; }.featured p { color: #adc0b9; }
 .product-card a { margin-top: auto; border-top: 1px solid var(--line); padding-top: 18px; display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; }.featured a { border-color: rgba(255,255,255,.12); }
-.placeholder-note { color: #7d877f; font-size: 11px; line-height: 1.5; margin: 14px 0 0; }
-
 .services { background: var(--ink-deep); color: white; }
 .services-layout { display: grid; grid-template-columns: 38% 62%; }
 .services-intro h2 { font-size: clamp(38px, 3.8vw, 54px); }.services-intro > p:last-child { color: #adc0ba; max-width: 280px; line-height: 1.7; margin-top: 24px; }
@@ -153,16 +151,9 @@ h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 4vw, 58px); line
 .service-list article > span { color: var(--green-bright); font-size: 10px; }.service-list h3 { font-family: "Manrope"; font-size: 21px; margin: 0 0 6px; }.service-list p { color: #9fb3ac; font-size: 13px; margin: 0; }.service-list b { color: #759188; font-size: 16px; font-weight: 400; }
 
 .contact { background: var(--cream); }
-.contact-layout { display: grid; grid-template-columns: 42% 58%; gap: 70px; }
+.contact-layout { display: grid; grid-template-columns: minmax(0, 42fr) minmax(0, 58fr); gap: 70px; }
 .contact-copy h2 em { color: var(--green); }.contact-copy > p:not(.section-kicker) { color: var(--muted); line-height: 1.7; max-width: 380px; }
 .contact-details { display: grid; grid-template-columns: 1fr 1fr; margin-top: 55px; border-top: 1px solid #d7d7cc; padding-top: 24px; }.contact-details div { border-right: 1px solid #d7d7cc; }.contact-details div:last-child { border: 0; padding-left: 24px; }.contact-details span { display: block; color: #929b94; text-transform: uppercase; letter-spacing: 1.4px; font-size: 9px; margin-bottom: 8px; }.contact-details a, .contact-details p { font-size: 13px; margin: 0; font-weight: 600; }
-.contact-form { background: var(--paper); border: 1px solid #dfdfd4; padding: 38px; }
-.contact-form label { display: grid; gap: 9px; color: #4e5c55; font-size: 12px; font-weight: 700; margin-bottom: 20px; }
-.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.contact-form input, .contact-form select, .contact-form textarea { width: 100%; border: 1px solid #d8dcd4; background: white; border-radius: 2px; color: var(--ink); font-family: inherit; font-size: 14px; padding: 13px 14px; outline: none; }
-.contact-form input, .contact-form select { height: 48px; }.contact-form textarea { resize: vertical; }.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgba(30,170,128,.1); }.contact-form .button { margin-top: 2px; }
-.form-status { min-height: 18px; color: #147657; font-size: 13px; margin: 14px 0 0; }.contact-form .placeholder-note { margin-top: 4px; }
-
 .site-footer { background: #071d19; color: white; }
 .footer-main { height: 130px; display: flex; align-items: center; border-bottom: 1px solid rgba(255,255,255,.09); }.footer-brand { margin-right: auto; }.footer-main nav { display: flex; gap: 28px; font-size: 12px; }.back-top { width: 42px; height: 42px; border: 1px solid rgba(255,255,255,.18); display: grid; place-items: center; margin-left: 55px; }
 .footer-bottom { height: 70px; display: flex; justify-content: space-between; align-items: center; color: #7f9991; font-size: 10px; }
@@ -196,6 +187,10 @@ h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 4vw, 58px); line
 .product-detail > p { color: #596760; line-height: 1.7; }
 .product-detail h3 { margin: 28px 0 10px; font-family: "Manrope", sans-serif; font-size: 16px; }
 .product-detail .tech-line { border-top: 1px solid var(--line); margin-top: 28px; padding-top: 18px; color: #78837d; font-size: 12px; }
+.product-demo-button { min-height: 48px; width: fit-content; max-width: 100%; margin-top: 24px; text-align: left; }
+.email-contact { min-height: 220px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; background: var(--ink); color: white; padding: 38px; }
+.email-contact > p { font-family: "Manrope", sans-serif; font-size: 28px; margin: 0 0 20px; }
+.email-contact > span { color: #b7c7c1; font-size: 12px; margin-top: 12px; }
 .detail-cta { padding: 90px 0; background: var(--ink-deep); color: white; }
 .detail-cta h2 { margin-bottom: 34px; }.detail-cta h2 em { color: var(--green-bright); }
 
@@ -221,7 +216,7 @@ h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 4vw, 58px); line
   .split-layout, .section-heading, .contact-layout { display: block; }.section-copy { padding-top: 30px; }.values-grid { grid-template-columns: 1fr; }.values-grid article, .values-grid article:not(:first-child) { border-right: 0; border-bottom: 1px solid var(--line); padding: 24px 0; }.values-grid article:last-child { border-bottom: 0; }.values-grid h3 { margin-top: 15px; }
   .section-heading > p { margin-top: 25px; }.product-grid { grid-template-columns: 1fr; }.product-card { min-height: 330px; }.product-icon { margin-bottom: 35px; }
   .services-layout { display: block; }.services-intro { margin-bottom: 50px; }.service-list article { grid-template-columns: 42px 1fr 20px; }
-  .contact-layout { display: block; }.contact-copy { margin-bottom: 45px; }.contact-details { margin-top: 35px; }.contact-form { padding: 24px 18px; }.form-row { grid-template-columns: 1fr; gap: 0; }
+  .contact-layout { display: block; }.contact-copy { margin-bottom: 45px; }.contact-details { margin-top: 35px; }.email-contact { min-height: 190px; padding: 28px 22px; }
   .footer-main { height: auto; min-height: 150px; flex-wrap: wrap; padding-block: 25px; }.footer-brand { width: 100%; }.footer-main nav { margin-top: 20px; gap: 16px; }.back-top { margin-left: auto; }.footer-bottom { height: auto; min-height: 80px; flex-direction: column; align-items: flex-start; justify-content: center; gap: 5px; }.footer-bottom p { margin: 4px 0; }
 }
 

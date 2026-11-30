@@ -3,38 +3,39 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Mer Software ERP project management and IFS implementation, development, and integration services." />
-    <title>ERP & IFS Services | Mer Software</title>
+    <meta name="description" content="Mer Software ERP project management and IFS implementation, development, and integration services." data-i18n-meta="servicesMeta" />
+    <title data-i18n-page-title="titleServices">ERP & IFS Services | Mer Software</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to main content</a>
+    <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
     <header class="site-header inner-header" id="top">
       <div class="container nav-wrap">
         <a class="brand" href="index.html" aria-label="Mer Software home">
           <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 31V11l14 12 14-12v20"/><path d="M7 31h28"/></svg></span>
           <span>Mer<span>Software</span></span>
         </a>
-        <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation"><span class="sr-only">Toggle navigation</span><span></span><span></span><span></span></button>
-        <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
-          <a href="index.html">Home</a>
-          <a href="index.html#about">About</a>
-          <a href="products.html">Products</a>
-          <a href="services.html" class="active">Services</a>
-          <a href="index.html#contact" class="nav-cta">Get in touch</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation" data-i18n-aria="menuToggle"><span class="sr-only" data-i18n="menuToggle">Toggle navigation</span><span></span><span></span><span></span></button>
+        <nav class="main-nav" id="main-navigation" aria-label="Main navigation" data-i18n-aria="mainNavigation">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <a href="index.html#about" data-i18n="navAbout">About</a>
+          <a href="products.html" data-i18n="navProducts">Products</a>
+          <a href="services.html" class="active" data-i18n="navServices">Services</a>
+          <a href="index.html#contact" class="nav-cta" data-i18n="navContact">Get in touch</a>
         </nav>
+        <div class="language-switcher" aria-label="Language" data-i18n-aria="languageLabel"><button type="button" class="language-option" data-language="en" aria-label="English">EN</button><button type="button" class="language-option" data-language="tr" aria-label="Türkçe">TR</button></div>
       </div>
     </header>
 
     <main id="main">
       <section class="inner-hero">
         <div class="container">
-          <p class="eyebrow"><span></span> ERP project management</p>
-          <h1>IFS services built around<br /><em>your project scope.</em></h1>
-          <p>Implementation, custom development, integration, and upgrade support for IFS ERP environments.</p>
+          <p class="eyebrow"><span></span> <span data-i18n="servicesHeroEyebrow">ERP project management</span></p>
+          <h1><span data-i18n="servicesHeroTitlePrefix">IFS services built around</span><br /><em data-i18n="servicesHeroTitleAccent">your project scope.</em></h1>
+          <p data-i18n="servicesHeroCopy">Implementation, custom development, integration, and upgrade support for IFS ERP environments.</p>
         </div>
       </section>
 
@@ -43,15 +44,15 @@
           <article class="detail-row" id="ifs-implementation">
             <div class="detail-number">01</div>
             <div class="detail-heading">
-              <p>ERP implementation</p>
-              <h2>End-to-End IFS ERP Implementation</h2>
+              <p data-i18n="implementationLabel">ERP implementation</p>
+              <h2 data-i18n="implementationTitle">End-to-End IFS ERP Implementation</h2>
             </div>
             <div class="detail-copy">
-              <p>Structured IFS ERP implementation support from initial project planning through configuration and launch activities.</p>
+              <p data-i18n="implementationCopy">Structured IFS ERP implementation support from initial project planning through configuration and launch activities.</p>
               <ul>
-                <li>Project requirements and implementation planning</li>
-                <li>IFS configuration aligned with the agreed project scope</li>
-                <li>Testing, go-live preparation, and implementation coordination</li>
+                <li data-i18n="implementationCore1">Project requirements and implementation planning</li>
+                <li data-i18n="implementationCore2">IFS configuration aligned with the agreed project scope</li>
+                <li data-i18n="implementationCore3">Testing, go-live preparation, and implementation coordination</li>
               </ul>
             </div>
           </article>
@@ -59,15 +60,15 @@
           <article class="detail-row" id="ifs-development">
             <div class="detail-number">02</div>
             <div class="detail-heading">
-              <p>Customer development</p>
-              <h2>Custom Development for IFS</h2>
+              <p data-i18n="developmentLabel">Customer development</p>
+              <h2 data-i18n="developmentTitle">Custom Development for IFS</h2>
             </div>
             <div class="detail-copy">
-              <p>Development work designed around customer requirements and the IFS environment.</p>
+              <p data-i18n="developmentCopy">Development work designed around customer requirements and the IFS environment.</p>
               <ul>
-                <li>Analysis of customer-specific IFS requirements</li>
-                <li>Custom developments for agreed business processes</li>
-                <li>Implementation support and validation of the developed solution</li>
+                <li data-i18n="developmentCore1">Analysis of customer-specific IFS requirements</li>
+                <li data-i18n="developmentCore2">Custom developments for agreed business processes</li>
+                <li data-i18n="developmentCore3">Implementation support and validation of the developed solution</li>
               </ul>
             </div>
           </article>
@@ -75,15 +76,15 @@
           <article class="detail-row" id="ifs-integration">
             <div class="detail-number">03</div>
             <div class="detail-heading">
-              <p>System integration</p>
-              <h2>IFS Systems Integration</h2>
+              <p data-i18n="integrationLabel">System integration</p>
+              <h2 data-i18n="integrationTitle">IFS Systems Integration</h2>
             </div>
             <div class="detail-copy">
-              <p>Integration planning and implementation between IFS and external software or internal project systems.</p>
+              <p data-i18n="integrationCopy">Integration planning and implementation between IFS and external software or internal project systems.</p>
               <ul>
-                <li>Third-party software integration</li>
-                <li>Integration between IFS and internal company projects</li>
-                <li>Interface coordination and integration implementation support</li>
+                <li data-i18n="integrationCore1">Third-party software integration</li>
+                <li data-i18n="integrationCore2">Integration between IFS and internal company projects</li>
+                <li data-i18n="integrationCore3">Interface coordination and integration implementation support</li>
               </ul>
             </div>
           </article>
@@ -91,15 +92,15 @@
           <article class="detail-row" id="ifs-upgrade">
             <div class="detail-number">04</div>
             <div class="detail-heading">
-              <p>Platform upgrade</p>
-              <h2>Upgrade to IFS Cloud</h2>
+              <p data-i18n="upgradeLabel">Platform upgrade</p>
+              <h2 data-i18n="upgradeTitle">Upgrade to IFS Cloud</h2>
             </div>
             <div class="detail-copy">
-              <p>Upgrade experience for IFS Applications 8, 9, and 10 moving to IFS Cloud.</p>
+              <p data-i18n="upgradeCopy">Upgrade experience for IFS Applications 8, 9, and 10 moving to IFS Cloud.</p>
               <ul>
-                <li>Code adaptation and merging</li>
-                <li>Data migration</li>
-                <li>Process optimization</li>
+                <li data-i18n="upgradeCore1">Code adaptation and merging</li>
+                <li data-i18n="upgradeCore2">Data migration</li>
+                <li data-i18n="upgradeCore3">Process optimization</li>
               </ul>
             </div>
           </article>
@@ -108,9 +109,9 @@
 
       <section class="detail-cta">
         <div class="container">
-          <p class="section-kicker">Start a project</p>
-          <h2>Discuss your IFS<br /><em>project requirements.</em></h2>
-          <a class="button button-primary" href="mailto:info@mersoftware.com.tr?subject=IFS%20project%20inquiry">Discuss an IFS project <span aria-hidden="true">→</span></a>
+          <p class="section-kicker" data-i18n="startProject">Start a project</p>
+          <h2><span data-i18n="projectCtaPrefix">Discuss your IFS</span><br /><em data-i18n="projectCtaAccent">project requirements.</em></h2>
+          <a class="button button-primary" href="mailto:info@mersoftware.com.tr?subject=IFS%20project%20inquiry" data-i18n-subject="ifsSubject"><span data-i18n="discussProject">Discuss an IFS project</span> <span aria-hidden="true">→</span></a>
         </div>
       </section>
     </main>
@@ -118,11 +119,12 @@
     <footer class="site-footer">
       <div class="container footer-main">
         <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 31V11l14 12 14-12v20"/><path d="M7 31h28"/></svg></span><span>Mer<span>Software</span></span></a>
-        <nav aria-label="Footer navigation"><a href="index.html#about">About</a><a href="products.html">Products</a><a href="services.html">Services</a><a href="index.html#contact">Contact</a></nav>
-        <a class="back-top" href="#top" aria-label="Back to top">↑</a>
+        <nav aria-label="Footer navigation" data-i18n-aria="footerNavigation"><a href="index.html#about" data-i18n="footerAbout">About</a><a href="products.html" data-i18n="navProducts">Products</a><a href="services.html" data-i18n="navServices">Services</a><a href="index.html#contact" data-i18n="footerContact">Contact</a></nav>
+        <a class="back-top" href="#top" aria-label="Back to top" data-i18n-aria="backToTop">↑</a>
       </div>
-      <div class="container footer-bottom"><p>© <span id="year"></span> Mer Software. All rights reserved.</p></div>
+      <div class="container footer-bottom"><p>© <span id="year"></span> <span data-i18n="copyright">Mer Software. All rights reserved.</span></p></div>
     </footer>
+    <script src="localize.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

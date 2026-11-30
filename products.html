@@ -3,83 +3,84 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Mer Software ready products for ITSM, inventory, 3D manufacturing, and ERP payment integration." />
-    <title>Ready Products | Mer Software</title>
+    <meta name="description" content="Mer Software ready products for ITSM, inventory, 3D manufacturing, and ERP payment integration." data-i18n-meta="productsMeta" />
+    <title data-i18n-page-title="titleProducts">Ready Products | Mer Software</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to main content</a>
+    <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
     <header class="site-header inner-header" id="top">
       <div class="container nav-wrap">
         <a class="brand" href="index.html" aria-label="Mer Software home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 31V11l14 12 14-12v20"/><path d="M7 31h28"/></svg></span><span>Mer<span>Software</span></span></a>
-        <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation"><span class="sr-only">Toggle navigation</span><span></span><span></span><span></span></button>
-        <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
-          <a href="index.html">Home</a><a href="index.html#about">About</a><a href="products.html" class="active">Products</a><a href="services.html">Services</a><a href="index.html#contact" class="nav-cta">Get in touch</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation" data-i18n-aria="menuToggle"><span class="sr-only" data-i18n="menuToggle">Toggle navigation</span><span></span><span></span><span></span></button>
+        <nav class="main-nav" id="main-navigation" aria-label="Main navigation" data-i18n-aria="mainNavigation">
+          <a href="index.html" data-i18n="navHome">Home</a><a href="index.html#about" data-i18n="navAbout">About</a><a href="products.html" class="active" data-i18n="navProducts">Products</a><a href="services.html" data-i18n="navServices">Services</a><a href="index.html#contact" class="nav-cta" data-i18n="navContact">Get in touch</a>
         </nav>
+        <div class="language-switcher" aria-label="Language" data-i18n-aria="languageLabel"><button type="button" class="language-option" data-language="en" aria-label="English">EN</button><button type="button" class="language-option" data-language="tr" aria-label="Türkçe">TR</button></div>
       </div>
     </header>
 
     <main id="main">
       <section class="inner-hero products-hero">
         <div class="container">
-          <p class="eyebrow"><span></span> Ready products</p>
-          <h1>Software for <em>focused business needs.</em></h1>
-          <p>Explore Mer Software products built for service management, retail operations, 3D manufacturing, and ERP payment integration.</p>
+          <p class="eyebrow"><span></span> <span data-i18n="productsHeroEyebrow">Ready products</span></p>
+          <h1><span data-i18n="productsHeroTitlePrefix">Software for</span> <em data-i18n="productsHeroTitleAccent">focused business needs.</em></h1>
+          <p data-i18n="productsHeroCopy">Explore Mer Software products built for service management, retail operations, 3D manufacturing, and ERP payment integration.</p>
         </div>
       </section>
 
       <section class="detail-page">
         <div class="container product-detail-grid">
           <article class="product-detail" id="itsm">
-            <div class="product-detail-top"><span>Product · 01</span><b>ITSM</b></div>
+            <div class="product-detail-top"><span><span data-i18n="productLabel">Product</span> · 01</span><b>ITSM</b></div>
             <h2>ITSM</h2>
-            <p>Support teams can track tasks, change requests, and approvals in one help desk portal.</p>
-            <h3>Core areas</h3>
-            <ul><li>Task tracking</li><li>Change requests</li><li>Approval workflows</li><li>Lessons learned and team chat</li></ul>
-            <a class="button button-primary product-demo-button" href="mailto:info@mersoftware.com.tr?subject=ITSM%20demo%20request">Request an ITSM demo <span aria-hidden="true">→</span></a>
-            <p class="tech-line">Technology: ASP.NET Core Blazor · SignalR · SQL Server</p>
+            <p data-i18n="product1Copy">Support teams can track tasks, change requests, and approvals in one help desk portal.</p>
+            <h3 data-i18n="coreAreas">Core areas</h3>
+            <ul><li data-i18n="itTaskTracking">Task tracking</li><li data-i18n="itChanges">Change requests</li><li data-i18n="itApprovals">Approval workflows</li><li data-i18n="itChat">Lessons learned and team chat</li></ul>
+            <a class="button button-primary product-demo-button" href="mailto:info@mersoftware.com.tr?subject=ITSM%20demo%20request" data-i18n-subject="itSubject"><span data-i18n="itDemo">Request an ITSM demo</span> <span aria-hidden="true">→</span></a>
+            <p class="tech-line" data-i18n="itTech">Technology: ASP.NET Core Blazor · SignalR · SQL Server</p>
           </article>
 
           <article class="product-detail" id="inventory">
-            <div class="product-detail-top"><span>Product · 02</span><b>Retail operations</b></div>
-            <h2>Order and Inventory Management</h2>
-            <p>Scan barcodes during stock counts and see where counted quantities differ from expected stock.</p>
-            <h3>Core areas</h3>
-            <ul><li>Barcode stock counting</li><li>Counting variance visibility</li><li>Product and stock management</li><li>Sales, purchasing, and reporting</li></ul>
-            <a class="button button-primary product-demo-button" href="mailto:info@mersoftware.com.tr?subject=Inventory%20demo%20request">Request an inventory demo <span aria-hidden="true">→</span></a>
-            <p class="tech-line">Technology: ASP.NET Core 8 · Blazor Server · .NET MAUI · SQL Server</p>
+            <div class="product-detail-top"><span><span data-i18n="productLabel">Product</span> · 02</span><b data-i18n="inventoryLabel">Retail operations</b></div>
+            <h2 data-i18n="inventoryName">Order and Inventory Management</h2>
+            <p data-i18n="inventoryCopy">Scan barcodes during stock counts and see where counted quantities differ from expected stock.</p>
+            <h3 data-i18n="coreAreas">Core areas</h3>
+            <ul><li data-i18n="inventoryCore1">Barcode stock counting</li><li data-i18n="inventoryCore2">Counting variance visibility</li><li data-i18n="inventoryCore3">Product and stock management</li><li data-i18n="inventoryCore4">Sales, purchasing, and reporting</li></ul>
+            <a class="button button-primary product-demo-button" href="mailto:info@mersoftware.com.tr?subject=Inventory%20demo%20request" data-i18n-subject="inventorySubject"><span data-i18n="inventoryDemo">Request an inventory demo</span> <span aria-hidden="true">→</span></a>
+            <p class="tech-line" data-i18n="inventoryTech">Technology: ASP.NET Core 8 · Blazor Server · .NET MAUI · SQL Server</p>
           </article>
 
           <article class="product-detail" id="workshop">
-            <div class="product-detail-top"><span>Product · 03</span><b>Manufacturing</b></div>
-            <h2>Collectra3D</h2>
-            <p><strong>3D Workshop and Manufacturing System</strong> — manage the flow from materials and recipes to production and customer orders.</p>
-            <h3>Core areas</h3>
-            <ul><li>Materials, products, and recipes</li><li>Production management</li><li>Customer orders and sales</li><li>Reports and file attachments</li></ul>
-            <a class="button button-primary product-demo-button" href="mailto:info@mersoftware.com.tr?subject=Collectra3D%20demo%20request">Request a Collectra3D demo <span aria-hidden="true">→</span></a>
-            <p class="tech-line">Technology: ASP.NET Core 10 · Blazor Server · EF Core · SQL Server</p>
+            <div class="product-detail-top"><span><span data-i18n="productLabel">Product</span> · 03</span><b data-i18n="workshopLabel">Manufacturing</b></div>
+            <h2 data-i18n="workshopName">Collectra3D</h2>
+            <p><strong data-i18n="workshopSubtitle">3D Workshop and Manufacturing System</strong> — <span data-i18n="workshopCopy">Manage the flow from materials and recipes to production and customer orders.</span></p>
+            <h3 data-i18n="coreAreas">Core areas</h3>
+            <ul><li data-i18n="workshopCore1">Materials, products, and recipes</li><li data-i18n="workshopCore2">Production management</li><li data-i18n="workshopCore3">Customer orders and sales</li><li data-i18n="workshopCore4">Reports and file attachments</li></ul>
+            <a class="button button-primary product-demo-button" href="mailto:info@mersoftware.com.tr?subject=Collectra3D%20demo%20request" data-i18n-subject="workshopSubject"><span data-i18n="workshopDemo">Request a Collectra3D demo</span> <span aria-hidden="true">→</span></a>
+            <p class="tech-line" data-i18n="workshopTech">Technology: ASP.NET Core 10 · Blazor Server · EF Core · SQL Server</p>
           </article>
 
           <article class="product-detail" id="bulut">
-            <div class="product-detail-top"><span>Product · 04</span><b>ERP integration</b></div>
-            <h2>Bulut Tahsilat Integration</h2>
-            <p>Sync bank and POS payment data with your ERP system.</p>
-            <h3>Core areas</h3>
-            <ul><li>Bank and POS payment data</li><li>Sub-firm and balance information</li><li>ERP synchronization</li></ul>
-            <a class="button button-primary product-demo-button" href="mailto:info@mersoftware.com.tr?subject=Bulut%20Tahsilat%20integration%20inquiry">Discuss Bulut Tahsilat integration <span aria-hidden="true">→</span></a>
-            <p class="tech-line">Technical: SOAP service integration · SQL Server · .NET 10 Blazor</p>
+            <div class="product-detail-top"><span><span data-i18n="productLabel">Product</span> · 04</span><b data-i18n="bulutLabel">ERP integration</b></div>
+            <h2 data-i18n="bulutName">Bulut Tahsilat Integration</h2>
+            <p data-i18n="bulutCopy">Sync bank and POS payment data with your ERP system.</p>
+            <h3 data-i18n="coreAreas">Core areas</h3>
+            <ul><li data-i18n="bulutCore1">Bank and POS payment data</li><li data-i18n="bulutCore2">Sub-firm and balance information</li><li data-i18n="bulutCore3">ERP synchronization</li></ul>
+            <a class="button button-primary product-demo-button" href="mailto:info@mersoftware.com.tr?subject=Bulut%20Tahsilat%20integration%20inquiry" data-i18n-subject="bulutSubject"><span data-i18n="bulutDemo">Discuss Bulut Tahsilat integration</span> <span aria-hidden="true">→</span></a>
+            <p class="tech-line" data-i18n="bulutTech">Technical: SOAP service integration · SQL Server · .NET 10 Blazor</p>
           </article>
         </div>
       </section>
 
       <section class="detail-cta">
         <div class="container">
-          <p class="section-kicker">Product inquiry</p>
-          <h2>Find the right solution<br /><em>for your operation.</em></h2>
-          <a class="button button-primary" href="index.html#contact">Contact Mer Software <span aria-hidden="true">→</span></a>
+          <p class="section-kicker" data-i18n="productInquiry">Product inquiry</p>
+          <h2><span data-i18n="productInquiryTitlePrefix">Find the right solution</span><br /><em data-i18n="productInquiryTitleAccent">for your operation.</em></h2>
+          <a class="button button-primary" href="index.html#contact"><span data-i18n="productInquiryLink">Contact Mer Software</span> <span aria-hidden="true">→</span></a>
         </div>
       </section>
     </main>
@@ -87,11 +88,12 @@
     <footer class="site-footer">
       <div class="container footer-main">
         <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 31V11l14 12 14-12v20"/><path d="M7 31h28"/></svg></span><span>Mer<span>Software</span></span></a>
-        <nav aria-label="Footer navigation"><a href="index.html#about">About</a><a href="products.html">Products</a><a href="services.html">Services</a><a href="index.html#contact">Contact</a></nav>
-        <a class="back-top" href="#top" aria-label="Back to top">↑</a>
+        <nav aria-label="Footer navigation" data-i18n-aria="footerNavigation"><a href="index.html#about" data-i18n="footerAbout">About</a><a href="products.html" data-i18n="navProducts">Products</a><a href="services.html" data-i18n="navServices">Services</a><a href="index.html#contact" data-i18n="footerContact">Contact</a></nav>
+        <a class="back-top" href="#top" aria-label="Back to top" data-i18n-aria="backToTop">↑</a>
       </div>
-      <div class="container footer-bottom"><p>© <span id="year"></span> Mer Software. All rights reserved.</p></div>
+      <div class="container footer-bottom"><p>© <span id="year"></span> <span data-i18n="copyright">Mer Software. All rights reserved.</span></p></div>
     </footer>
+    <script src="localize.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

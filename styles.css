@@ -164,6 +164,15 @@ h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 4vw, 58px); line
 .footer-main { height: 130px; display: flex; align-items: center; border-bottom: 1px solid rgba(255,255,255,.09); }.footer-brand { margin-right: auto; }.footer-main nav { display: flex; gap: 28px; font-size: 12px; }.back-top { width: 42px; height: 42px; border: 1px solid rgba(255,255,255,.18); display: grid; place-items: center; margin-left: 55px; }
 .footer-bottom { height: 70px; display: flex; justify-content: space-between; align-items: center; color: #7f9991; font-size: 10px; }
 .solutions-preview { background: var(--cream); }
+.partnerships { background: var(--paper); padding-top: 90px; padding-bottom: 90px; }
+.partnerships h2 { max-width: 760px; margin-bottom: 42px; }
+.partner-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.partner-grid article { min-width: 0; display: grid; grid-template-columns: 74px 1fr; align-items: center; gap: 24px; min-height: 170px; padding: 28px 34px 28px 0; }
+.partner-grid article + article { border-left: 1px solid var(--line); padding-left: 34px; }
+.partner-mark { width: 74px; height: 74px; display: grid; place-items: center; border: 1px solid #bbc6bf; border-radius: 50%; color: var(--green); font-family: "Manrope", sans-serif; font-size: 18px; font-weight: 800; letter-spacing: -.5px; }
+.microsoft-mark { border-radius: 16px; color: #2b6cb0; }
+.partner-grid h3 { margin: 0 0 8px; font-family: "Manrope", sans-serif; font-size: 20px; }
+.partner-grid p { margin: 0; color: var(--muted); line-height: 1.65; }
 .solutions-preview-layout { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid #dcded3; }
 .solutions-preview-layout article { min-height: 300px; padding: 48px; background: var(--paper); }
 .solutions-preview-layout article + article { border-left: 1px solid #dcded3; background: #f0eee5; }
@@ -215,6 +224,7 @@ h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 4vw, 58px); line
 
 @media (max-width: 680px) {
   .container { width: calc(100% - 32px); }
+  .partnerships { padding-top: 65px; padding-bottom: 65px; }.partner-grid { grid-template-columns: 1fr; }.partner-grid article { grid-template-columns: 58px 1fr; gap: 16px; min-height: 150px; padding: 24px 0; }.partner-grid article + article { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }.partner-mark { width: 58px; height: 58px; }.partner-grid h3 { font-size: 17px; }.partner-grid p { font-size: 13px; }
   .solutions-preview-layout { grid-template-columns: 1fr; }.solutions-preview-layout article { min-height: 250px; padding: 34px 28px; }.solutions-preview-layout article + article { border-left: 0; border-top: 1px solid #dcded3; }
   .inner-hero { min-height: 360px; }.inner-hero h1 { font-size: 43px; letter-spacing: -2.5px; }.inner-hero .container > p:last-child { font-size: 15px; }
   .detail-page { padding: 55px 0; }.detail-row { grid-template-columns: 42px 1fr; gap: 10px; padding: 36px 0; }.detail-copy { grid-column: 2; margin-top: 12px; }.product-detail-grid { grid-template-columns: 1fr; }.product-detail { min-height: auto; padding: 28px 22px; }.detail-cta { padding: 65px 0; }

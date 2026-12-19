@@ -14,8 +14,8 @@ servicesHref: "./services.html"
 contactHref: "./#contact"
 productsPath: "./products.html"
 servicesPath: "./services.html"
-enSwitchPath: "./"
-trSwitchPath: "./tr/"
+enSwitchHref: "./"
+trSwitchHref: "./tr/"
 title: "MER Software | IFS ERP Consulting & Business Applications"
 description: "MER Software provides IFS ERP consulting, IFS Cloud upgrades, systems integration, and business applications."
 canonical: "https://mersoftware-hrolin.github.io/mer-website/"
@@ -128,9 +128,9 @@ permalink: "/index.html"
       <p>{{ i18n.en.contactCopy }}</p>
       <div class="contact-details">
         <div><span>{{ i18n.en.emailLabel }}</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
-        <div><span>{{ i18n.en.phoneLabel }}</span><p>{{ site.phone }}</p></div>
+        <div><span>{{ i18n.en.phoneLabel }}</span><a href="tel:+905382579918">{{ site.phone }}</a></div>
         <div><span>{{ i18n.en.addressLabel }}</span><p>{{ site.address }}</p></div>
-        <div><span>{{ i18n.en.linkedinLabel }}</span><p>{{ site.linkedin }}</p></div>
+        <div><span>{{ i18n.en.linkedinLabel }}</span><a href="{{ site.linkedin }}" rel="noopener noreferrer" target="_blank">{{ site.linkedin }}</a></div>
       </div>
     </div>
     <form class="contact-form" id="contact-form" novalidate data-form-endpoint="{{ site.formEndpoint }}">

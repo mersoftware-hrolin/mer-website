@@ -1,0 +1,22 @@
+{
+  "name": "mersoftware-hrolin-fictional-sniffle",
+  "version": "1.0.0",
+  "description": "",
+  "main": "localize.js",
+  "scripts": {
+    "build": "node scripts/check-i18n-parity.js && eleventy",
+    "build:check": "node scripts/check-i18n-parity.js",
+    "serve": "eleventy --serve",
+    "test:i18n": "node scripts/check-i18n-parity.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/manrope": "^5.3.2",
+    "sharp": "^0.35.6"
+  }
+}

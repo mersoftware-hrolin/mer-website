@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#eef1ed"/>
+  <rect x="24" y="24" width="912" height="492" rx="12" fill="#fbfaf6" stroke="#d9ddd4" stroke-width="2"/>
+  <path d="M24 94h912" stroke="#d9ddd4" stroke-width="2"/>
+  <circle cx="54" cy="59" r="7" fill="#50d4a5"/>
+  <text x="480" y="286" text-anchor="middle" fill="#66736e" font-family="Arial, sans-serif" font-size="28">TODO(owner): approved product screenshot</text>
+  <text x="480" y="326" text-anchor="middle" fill="#66736e" font-family="Arial, sans-serif" font-size="18">No representative or fictional screen is published here.</text>
+</svg>

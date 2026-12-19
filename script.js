@@ -58,10 +58,21 @@ if (form) {
         error: "Your inquiry could not be submitted. Please email info@mersoftware.com.tr instead."
       };
 
+  form.querySelectorAll("input, textarea").forEach((field) => {
+    field.addEventListener("input", () => field.removeAttribute("aria-invalid"));
+    field.addEventListener("change", () => field.removeAttribute("aria-invalid"));
+  });
+
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
+    status.className = "form-status";
+    form.querySelectorAll("[aria-invalid]").forEach((field) => field.removeAttribute("aria-invalid"));
     if (!form.checkValidity()) {
+      status.className = "form-status form-status-error";
       status.textContent = messages.required;
+      form.querySelectorAll(":invalid").forEach((field) => {
+        if (field !== form.elements.companyWebsite) field.setAttribute("aria-invalid", "true");
+      });
       form.reportValidity();
       return;
     }
@@ -69,6 +80,7 @@ if (form) {
 
     const endpoint = form.dataset.formEndpoint;
     if (!endpoint || endpoint.startsWith("TODO(owner)")) {
+      status.className = "form-status form-status-error";
       status.textContent = messages.error;
       return;
     }
@@ -83,9 +95,11 @@ if (form) {
         body: JSON.stringify(data)
       });
       if (!response.ok) throw new Error("Form submission failed");
+      status.className = "form-status form-status-success";
       status.textContent = messages.success;
       form.reset();
     } catch (_error) {
+      status.className = "form-status form-status-error";
       status.textContent = messages.error;
     } finally {
       submitButton.disabled = false;

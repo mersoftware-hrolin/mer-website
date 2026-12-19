@@ -142,8 +142,8 @@ permalink: "/index.html"
       </div>
       <label>{{ i18n.en.formEmail }}<input type="email" name="email" autocomplete="email" required></label>
       <label>{{ i18n.en.formMessage }}<textarea name="message" rows="5" required></textarea></label>
-      <label class="consent"><input type="checkbox" name="kvkkConsent" required> <span>{{ i18n.en.formConsent }} <a href="./privacy.html">Privacy Notice</a>.</span></label>
       <input type="text" name="companyWebsite" tabindex="-1" autocomplete="off" class="honeypot" aria-hidden="true">
+      <p class="form-privacy-note">We use the information you provide to review and respond to your inquiry. For details, please read our <a href="./privacy.html">Website Visitor and Contact Privacy Notice</a>.</p>
       <button class="button button-primary" type="submit">{{ i18n.en.formSubmit }} <span aria-hidden="true">→</span></button>
       <p class="form-status" role="status" aria-live="polite"></p>
     </form>

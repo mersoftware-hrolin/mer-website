@@ -90,8 +90,8 @@
           <span>{{ i18n[lang].phoneLabel }}: <a href="tel:+905382579918">{{ site.phone }}</a></span>
           <span>{{ i18n[lang].addressLabel }}: {{ site.address }}</span>
           <span>{{ i18n[lang].linkedinLabel }}: <a href="{{ site.linkedin }}" rel="noopener noreferrer" target="_blank">{{ site.linkedin }}</a></span>
-          <span>TODO(owner): {{ i18n[lang].legalName }}</span>
-          <span>TODO(owner): {{ site.registration }}</span>
+          <span>{{ i18n[lang].legalName }}</span>
+          {% if site.registration %}<span>{{ site.registration }}</span>{% endif %}
         </address>
       </div>
     </footer>

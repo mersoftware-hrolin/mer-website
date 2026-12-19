@@ -16,6 +16,19 @@ if (menuButton && navigation) {
   });
 }
 
+const hostSections = [...document.querySelectorAll("[data-host-section]")];
+if (hostSections.length) {
+  const hostname = window.location.hostname.toLowerCase();
+  const useGitHubText =
+    hostname === "localhost" ||
+    hostname === "127.0.0.1" ||
+    hostname.endsWith(".github.io");
+  hostSections.forEach((section) => {
+    section.hidden =
+      section.dataset.hostSection === "github" ? !useGitHubText : useGitHubText;
+  });
+}
+
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
 

@@ -193,6 +193,8 @@ h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 4vw, 58px); line
 .microsoft-mark { border-radius: 16px; color: #2b6cb0; }
 .partner-grid h3 { margin: 0 0 8px; font-family: "Manrope", sans-serif; font-size: 20px; }
 .partner-grid p { margin: 0; color: var(--muted); line-height: 1.65; }
+.partner-logo { width: 210px; max-width: 210px; height: auto; display: block; object-fit: contain; }
+.partner-logo-allround { justify-self: start; }
 .solutions-preview-layout { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid #dcded3; }
 .solutions-preview-layout article { min-height: 300px; padding: 48px; background: var(--paper); }
 .solutions-preview-layout article + article { border-left: 1px solid #dcded3; background: #f0eee5; }
@@ -272,6 +274,7 @@ h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 4vw, 58px); line
   .container { width: calc(100% - 32px); }
   .brand-logo, .footer-brand .brand-logo { width: 150px; max-width: 150px; }
   .partnerships { padding-top: 65px; padding-bottom: 65px; }.partner-grid { grid-template-columns: 1fr; }.partner-grid article { grid-template-columns: 58px 1fr; gap: 16px; min-height: 150px; padding: 24px 0; }.partner-grid article + article { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }.partner-mark { width: 58px; height: 58px; font-size: 8px; }.partner-grid h3 { font-size: 17px; }.partner-grid p { font-size: 13px; }
+  .partner-grid article:first-child { grid-template-columns: 150px 1fr; }.partner-logo-allround { width: 150px; max-width: 150px; }
   .solutions-preview-layout { grid-template-columns: 1fr; }.solutions-preview-layout article { min-height: 250px; padding: 34px 28px; }.solutions-preview-layout article + article { border-left: 0; border-top: 1px solid #dcded3; }
   .inner-hero { min-height: 360px; }.inner-hero h1 { font-size: 43px; letter-spacing: -2.5px; }.inner-hero .container > p:last-child { font-size: 15px; }
   .detail-page { padding: 55px 0; }.detail-row { grid-template-columns: 42px 1fr; gap: 10px; padding: 36px 0; }.detail-copy { grid-column: 2; margin-top: 12px; }.product-detail-grid { grid-template-columns: 1fr; }.product-detail { min-height: auto; padding: 28px 22px; }.detail-cta { padding: 65px 0; }

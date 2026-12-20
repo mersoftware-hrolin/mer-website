@@ -29,7 +29,7 @@ permalink: "/products.html"
 <section class="detail-page"><div class="container product-detail-grid">
   {% set products = [
     {id:"itsm", label:"ITSM", name:"ITSM", copy:i18n.en.product1Copy, core:[i18n.en.itTaskTracking,i18n.en.itChanges,i18n.en.itApprovals,i18n.en.itChat], demo:i18n.en.itDemo, subject:i18n.en.itSubject, tech:i18n.en.itTech, alt:"TODO(owner): approved ITSM product screenshot"},
-    {id:"inventory", label:i18n.en.inventoryLabel, name:i18n.en.inventoryName, copy:i18n.en.inventoryCopy, core:[i18n.en.inventoryCore1,i18n.en.inventoryCore2,i18n.en.inventoryCore3,i18n.en.inventoryCore4], demo:i18n.en.inventoryDemo, subject:i18n.en.inventorySubject, tech:i18n.en.inventoryTech, alt:"TODO(owner): approved inventory counting and variance screenshot"},
+    {id:"inventory", label:i18n.en.inventoryLabel, name:i18n.en.inventoryName, copy:i18n.en.inventoryCopy, core:[i18n.en.inventoryCore1,i18n.en.inventoryCore2,i18n.en.inventoryCore3,i18n.en.inventoryCore4], demo:i18n.en.inventoryDemo, subject:i18n.en.inventorySubject, tech:i18n.en.inventoryTech, alt:"Order and Inventory Management dashboard showing total products, low-stock alerts, today's sales and monthly sales"},
     {id:"workshop", label:i18n.en.workshopLabel, name:i18n.en.workshopName, copy:i18n.en.workshopSubtitle + " — " + i18n.en.workshopCopy, core:[i18n.en.workshopCore1,i18n.en.workshopCore2,i18n.en.workshopCore3,i18n.en.workshopCore4], demo:i18n.en.workshopDemo, subject:i18n.en.workshopSubject, tech:i18n.en.workshopTech, alt:"TODO(owner): approved Collectra3D product screenshot"},
     {id:"bulut", label:i18n.en.bulutLabel, name:i18n.en.bulutName, copy:i18n.en.bulutCopy, core:[i18n.en.bulutCore1,i18n.en.bulutCore2,i18n.en.bulutCore3], demo:i18n.en.bulutDemo, subject:i18n.en.bulutSubject, tech:i18n.en.bulutTech, alt:"TODO(owner): approved Bulut Tahsilat Integration product screenshot"},
     {id:"continuous-improvement", label:i18n.en.improvementLabel, name:i18n.en.improvementName, copy:i18n.en.improvementCopy, core:[i18n.en.improvementCore1,i18n.en.improvementCore2,i18n.en.improvementCore3,i18n.en.improvementCore4], demo:i18n.en.improvementDemo, subject:i18n.en.improvementSubject, tech:i18n.en.improvementTech, alt:"TODO(owner): approved Continuous Improvement product screenshot"},
@@ -41,7 +41,11 @@ permalink: "/products.html"
     <h2>{{ product.name }}</h2>
     <p>{{ product.copy }}</p>
     <figure class="product-screenshot">
+      {% if product.id == "inventory" %}
+      <img src="./assets/mer-inventory-dashboard.png" width="1597" height="538" loading="lazy" alt="{{ product.alt }}">
+      {% else %}
       <img src="./assets/TODO-owner-screenshot-placeholder.svg" width="960" height="540" loading="lazy" alt="{{ product.alt }}">
+      {% endif %}
     </figure>
     <h3>{{ i18n.en.coreAreas }}</h3>
     <ul>{% for item in product.core %}<li>{{ item }}</li>{% endfor %}</ul>

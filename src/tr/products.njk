@@ -26,7 +26,7 @@ permalink: "/tr/products.html"
 <section class="inner-hero products-hero"><div class="container"><p class="eyebrow"><span></span><span>{{ i18n.tr.productsHeroEyebrow }}</span></p><h1>{{ i18n.tr.productsHeroTitlePrefix }} <em>{{ i18n.tr.productsHeroTitleAccent }}</em></h1><p>{{ i18n.tr.productsHeroCopy }}</p></div></section>
 <section class="detail-page"><div class="container product-detail-grid">
   {% set products = [
-    {id:"itsm", label:"ITSM", name:"ITSM", copy:i18n.tr.product1Copy, core:[i18n.tr.itTaskTracking,i18n.tr.itChanges,i18n.tr.itApprovals,i18n.tr.itChat], demo:i18n.tr.itDemo, subject:i18n.tr.itSubject, tech:i18n.tr.itTech, alt:"TODO(owner): onaylanmış ITSM ürün ekran görüntüsü"},
+    {id:"itsm", label:"ITSM", name:"ITSM", copy:i18n.tr.product1Copy, core:[i18n.tr.itTaskTracking,i18n.tr.itChanges,i18n.tr.itApprovals,i18n.tr.itChat], demo:i18n.tr.itDemo, subject:i18n.tr.itSubject, tech:i18n.tr.itTech, alt:"Açık görevler, SLA ihlalleri, bekleyen onaylar ve çözülen görevleri gösteren ITSM panosu"},
     {id:"inventory", label:i18n.tr.inventoryLabel, name:i18n.tr.inventoryName, copy:i18n.tr.inventoryCopy, core:[i18n.tr.inventoryCore1,i18n.tr.inventoryCore2,i18n.tr.inventoryCore3,i18n.tr.inventoryCore4], demo:i18n.tr.inventoryDemo, subject:i18n.tr.inventorySubject, tech:i18n.tr.inventoryTech, alt:"Sipariş ve Envanter Yönetimi panosu; toplam ürün, düşük stok uyarıları, bugünkü satışlar ve aylık satışlar"},
     {id:"workshop", label:i18n.tr.workshopLabel, name:i18n.tr.workshopName, copy:i18n.tr.workshopSubtitle + " — " + i18n.tr.workshopCopy, core:[i18n.tr.workshopCore1,i18n.tr.workshopCore2,i18n.tr.workshopCore3,i18n.tr.workshopCore4], demo:i18n.tr.workshopDemo, subject:i18n.tr.workshopSubject, tech:i18n.tr.workshopTech, alt:"TODO(owner): onaylanmış Collectra3D ürün ekran görüntüsü"},
     {id:"bulut", label:i18n.tr.bulutLabel, name:i18n.tr.bulutName, copy:i18n.tr.bulutCopy, core:[i18n.tr.bulutCore1,i18n.tr.bulutCore2,i18n.tr.bulutCore3], demo:i18n.tr.bulutDemo, subject:i18n.tr.bulutSubject, tech:i18n.tr.bulutTech, alt:"TODO(owner): onaylanmış Bulut Tahsilat Entegrasyonu ürün ekran görüntüsü"},
@@ -38,7 +38,9 @@ permalink: "/tr/products.html"
     <div class="product-detail-top"><span>{{ i18n.tr.productLabel }} · {{ loop.index }}</span><b>{{ product.label }}</b></div>
     <h2>{{ product.name }}</h2><p>{{ product.copy }}</p>
     <figure class="product-screenshot">
-      {% if product.id == "inventory" %}
+      {% if product.id == "itsm" %}
+      <img src="../assets/mer-itsm-dashboard.png" width="1706" height="930" loading="lazy" alt="{{ product.alt }}">
+      {% elif product.id == "inventory" %}
       <img src="../assets/mer-inventory-dashboard.png" width="1597" height="538" loading="lazy" alt="{{ product.alt }}">
       {% else %}
       <img src="../assets/TODO-owner-screenshot-placeholder.svg" width="960" height="540" loading="lazy" alt="{{ product.alt }}">

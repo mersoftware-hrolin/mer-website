@@ -4,11 +4,11 @@
 
 Configure these server environment variables on Natro:
 
-- `GRAPH_TENANT_ID`
-- `GRAPH_CLIENT_ID`
+- `GRAPH_TENANT_ID=531d5ffb-3bde-44dd-8bc8-713ee26d8ce0`
+- `GRAPH_CLIENT_ID=0e85d0b5-8474-44dd-98ad-be749c4a46b2`
 - `GRAPH_CLIENT_SECRET`
 - `GRAPH_SENDER` (defaults to `info@mersoftware.com.tr`)
-- `CONTACT_ALLOWED_ORIGINS` (comma-separated HTTPS origins allowed to submit)
+- `CONTACT_ALLOWED_ORIGINS=https://www.mersoftware.com.tr,https://mersoftware.com.tr`
 
 The recipient is fixed to `info@mersoftware.com.tr`.
 

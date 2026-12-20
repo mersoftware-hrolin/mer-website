@@ -61,6 +61,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green-bright); 
 .brand-mark svg { width: 28px; fill: none; stroke: currentColor; stroke-width: 1.8; }
 .brand-logo { width: 170px; max-width: 170px; height: auto; display: block; object-fit: contain; }
 .footer-brand .brand-logo { width: 170px; }
+.brand { flex-direction: column; align-items: flex-start; gap: 3px; }
+.brand-slogan { display: block; color: #b7d7cc; font-family: "DM Sans", sans-serif; font-size: 10px; line-height: 1.2; letter-spacing: 1.2px; white-space: nowrap; }
+.footer-brand .brand-slogan { color: #91a9a1; font-size: 9px; }
 .main-nav { display: flex; align-items: center; gap: 34px; font-size: 14px; font-weight: 600; }
 .main-nav a { opacity: .82; transition: .2s; }
 .main-nav a:hover, .main-nav a.active { opacity: 1; }
@@ -191,6 +194,15 @@ h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 4vw, 58px); line
 .partner-grid article + article { border-left: 1px solid var(--line); padding-left: 34px; }
 .partner-grid h3 { margin: 0 0 8px; font-family: "Manrope", sans-serif; font-size: 20px; }
 .partner-grid p { margin: 0; color: var(--muted); line-height: 1.65; }
+.mer-meaning { background: var(--paper); border-top: 1px solid var(--line); }
+.mer-meaning h2 { font-size: clamp(34px, 3.5vw, 48px); }
+.mer-meaning-intro { max-width: 760px; color: var(--muted); line-height: 1.7; margin: 18px 0 38px; }
+.mer-card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.mer-card-grid article { min-width: 0; min-height: 220px; padding: 30px 34px 28px 0; }
+.mer-card-grid article + article { border-left: 1px solid var(--line); padding-left: 34px; }
+.mer-card-grid strong { display: block; color: var(--green); font-family: "Manrope", sans-serif; font-size: 64px; line-height: 1; letter-spacing: -4px; }
+.mer-card-grid h3 { margin: 18px 0 10px; font-family: "Manrope", sans-serif; font-size: 21px; }
+.mer-card-grid p { margin: 0; color: var(--muted); line-height: 1.65; }
 .solutions-preview-layout { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid #dcded3; }
 .solutions-preview-layout article { min-height: 300px; padding: 48px; background: var(--paper); }
 .solutions-preview-layout article + article { border-left: 1px solid #dcded3; background: #f0eee5; }
@@ -204,6 +216,9 @@ h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 4vw, 58px); line
 .inner-hero .container > p:last-child { max-width: 620px; color: #bdcbc6; font-size: 17px; line-height: 1.7; margin-top: 24px; }
 .detail-page { padding: 90px 0; background: var(--paper); }
 .detail-list { border-top: 1px solid var(--line); }
+.service-group-heading { display: grid; grid-template-columns: 180px 1fr; align-items: baseline; gap: 24px; border-top: 1px solid var(--line); padding: 28px 0 0; margin-top: 20px; }
+.service-group-heading h2 { font-size: 28px; letter-spacing: -1.5px; }
+.service-group-heading p { margin: 0; color: var(--muted); line-height: 1.65; }
 .detail-row { display: grid; grid-template-columns: 70px 38% 1fr; gap: 30px; padding: 48px 0; border-bottom: 1px solid var(--line); }
 .detail-number { color: var(--green); font-size: 11px; font-weight: 700; padding-top: 8px; }
 .detail-heading p { color: #87918a; text-transform: uppercase; letter-spacing: 1.5px; font-size: 10px; margin: 0 0 12px; }
@@ -271,9 +286,11 @@ h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 4vw, 58px); line
   .container { width: calc(100% - 32px); }
   .brand-logo, .footer-brand .brand-logo { width: 150px; max-width: 150px; }
   .partnerships { padding-top: 65px; padding-bottom: 65px; }.partner-grid { grid-template-columns: 1fr; }.partner-grid article { min-height: 150px; padding: 24px 0; }.partner-grid article + article { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }.partner-grid h3 { font-size: 17px; }.partner-grid p { font-size: 13px; }
+  .mer-card-grid { grid-template-columns: 1fr; }.mer-card-grid article { min-height: 180px; padding: 26px 0; }.mer-card-grid article + article { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }.mer-card-grid strong { font-size: 52px; }
   .solutions-preview-layout { grid-template-columns: 1fr; }.solutions-preview-layout article { min-height: 250px; padding: 34px 28px; }.solutions-preview-layout article + article { border-left: 0; border-top: 1px solid #dcded3; }
   .inner-hero { min-height: 360px; }.inner-hero h1 { font-size: 43px; letter-spacing: -2.5px; }.inner-hero .container > p:last-child { font-size: 15px; }
   .detail-page { padding: 55px 0; }.detail-row { grid-template-columns: 42px 1fr; gap: 10px; padding: 36px 0; }.detail-copy { grid-column: 2; margin-top: 12px; }.product-detail-grid { grid-template-columns: 1fr; }.product-detail { min-height: auto; padding: 28px 22px; }.detail-cta { padding: 65px 0; }
+  .service-group-heading { grid-template-columns: 1fr; gap: 6px; }
   .hero, .hero-grid { min-height: 760px; }.hero-grid { display: block; padding-top: 150px; }.hero h1 { font-size: 46px; }.hero-lede { font-size: 16px; }.hero-actions { align-items: flex-start; flex-direction: column; gap: 12px; }.hero-visual { height: 240px; margin-top: 20px; opacity: .9; }.system-card { width: 300px; min-height: 210px; right: 0; top: 25px; }.metric-card { height: 95px; }.mini-chart, .nodes { height: 44px; }.float-badge { display: none; }.orbit-one { width: 300px; height: 300px; right: 0; top: 0; }.orbit-two { width: 220px; height: 220px; right: 10px; top: 40px; }
   .trust-grid { grid-template-columns: 1fr 1fr; }.trust-grid div { font-size: 11px; }
   .split-layout, .section-heading, .contact-layout { display: block; }.section-copy { padding-top: 30px; }.values-grid { grid-template-columns: 1fr; }.values-grid article, .values-grid article:not(:first-child) { border-right: 0; border-bottom: 1px solid var(--line); padding: 24px 0; }.values-grid article:last-child { border-bottom: 0; }.values-grid h3 { margin-top: 15px; }

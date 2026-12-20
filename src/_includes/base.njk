@@ -44,10 +44,7 @@
     <header class="site-header{% if not isHome %} inner-header{% endif %}" id="top">
       <div class="container nav-wrap">
         <a class="brand" href="{{ homeHref }}" aria-label="{{ i18n[lang].brandHome }}">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 42 42"><path d="M7 31V11l14 12 14-12v20"/><path d="M7 31h28"/></svg>
-          </span>
-          <span>MER<span> Software</span></span>
+          <img class="brand-logo" src="{{ basePath }}/assets/mer-software-logo-koyu-zemin.svg" width="404" height="128" alt="" />
         </a>
         <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation" data-i18n-aria="menuToggle" aria-label="{{ i18n[lang].menuToggle }}">
           <span class="sr-only">{{ i18n[lang].menuToggle }}</span><span></span><span></span><span></span>
@@ -70,8 +67,7 @@
     <footer class="site-footer">
       <div class="container footer-main">
         <a class="brand footer-brand" href="{{ homeHref }}" aria-label="{{ i18n[lang].brandHome }}">
-          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 31V11l14 12 14-12v20"/><path d="M7 31h28"/></svg></span>
-          <span>MER<span> Software</span></span>
+          <img class="brand-logo" src="{{ basePath }}/assets/mer-software-logo-koyu-zemin.svg" width="404" height="128" alt="" />
         </a>
         <nav aria-label="{{ i18n[lang].footerNavigation }}">
           <a href="{{ aboutHref }}">{{ i18n[lang].footerAbout }}</a>

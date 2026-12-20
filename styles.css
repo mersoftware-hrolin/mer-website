@@ -59,6 +59,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green-bright); 
 .brand > span:last-child span { font-weight: 600; opacity: .72; }
 .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.3); border-radius: 50%; }
 .brand-mark svg { width: 28px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.brand-logo { width: 170px; max-width: 170px; height: auto; display: block; object-fit: contain; }
+.footer-brand .brand-logo { width: 170px; }
 .main-nav { display: flex; align-items: center; gap: 34px; font-size: 14px; font-weight: 600; }
 .main-nav a { opacity: .82; transition: .2s; }
 .main-nav a:hover, .main-nav a.active { opacity: 1; }
@@ -268,6 +270,7 @@ h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 4vw, 58px); line
 
 @media (max-width: 680px) {
   .container { width: calc(100% - 32px); }
+  .brand-logo, .footer-brand .brand-logo { width: 150px; max-width: 150px; }
   .partnerships { padding-top: 65px; padding-bottom: 65px; }.partner-grid { grid-template-columns: 1fr; }.partner-grid article { grid-template-columns: 58px 1fr; gap: 16px; min-height: 150px; padding: 24px 0; }.partner-grid article + article { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }.partner-mark { width: 58px; height: 58px; font-size: 8px; }.partner-grid h3 { font-size: 17px; }.partner-grid p { font-size: 13px; }
   .solutions-preview-layout { grid-template-columns: 1fr; }.solutions-preview-layout article { min-height: 250px; padding: 34px 28px; }.solutions-preview-layout article + article { border-left: 0; border-top: 1px solid #dcded3; }
   .inner-hero { min-height: 360px; }.inner-hero h1 { font-size: 43px; letter-spacing: -2.5px; }.inner-hero .container > p:last-child { font-size: 15px; }

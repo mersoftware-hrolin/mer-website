@@ -31,12 +31,14 @@ permalink: "/tr/products.html"
     {id:"workshop", label:i18n.tr.workshopLabel, name:i18n.tr.workshopName, copy:i18n.tr.workshopSubtitle + " — " + i18n.tr.workshopCopy, core:[i18n.tr.workshopCore1,i18n.tr.workshopCore2,i18n.tr.workshopCore3,i18n.tr.workshopCore4], demo:i18n.tr.workshopDemo, subject:i18n.tr.workshopSubject, tech:i18n.tr.workshopTech, alt:"Stok durumu, üretim toplamları ve güncel üretim görünümünü gösteren Collectra3D panosu"},
     {id:"bulut", label:i18n.tr.bulutLabel, name:i18n.tr.bulutName, copy:i18n.tr.bulutCopy, core:[i18n.tr.bulutCore1,i18n.tr.bulutCore2,i18n.tr.bulutCore3], demo:i18n.tr.bulutDemo, subject:i18n.tr.bulutSubject, tech:i18n.tr.bulutTech, alt:"TODO(owner): onaylanmış Bulut Tahsilat Entegrasyonu ürün ekran görüntüsü"},
     {id:"continuous-improvement", label:i18n.tr.improvementLabel, name:i18n.tr.improvementName, copy:i18n.tr.improvementCopy, core:[i18n.tr.improvementCore1,i18n.tr.improvementCore2,i18n.tr.improvementCore3,i18n.tr.improvementCore4], demo:i18n.tr.improvementDemo, subject:i18n.tr.improvementSubject, tech:i18n.tr.improvementTech, alt:"TODO(owner): onaylanmış Sürekli İyileştirme ürün ekran görüntüsü"},
-    {id:"businesscards", label:i18n.tr.businessCardsLabel, name:i18n.tr.businessCardsName, copy:i18n.tr.businessCardsCopy, core:[i18n.tr.businessCardsCore1,i18n.tr.businessCardsCore2,i18n.tr.businessCardsCore3,i18n.tr.businessCardsCore4], demo:i18n.tr.businessCardsDemo, subject:i18n.tr.businessCardsSubject, tech:i18n.tr.businessCardsTech, alt:"TODO(owner): onaylanmış BusinessCards ürün ekran görüntüsü"}
+    {id:"businesscards", label:i18n.tr.businessCardsLabel, name:i18n.tr.businessCardsName, copy:i18n.tr.businessCardsCopy, core:[i18n.tr.businessCardsCore1,i18n.tr.businessCardsCore2,i18n.tr.businessCardsCore3,i18n.tr.businessCardsCore4], demo:i18n.tr.businessCardsDemo, subject:i18n.tr.businessCardsSubject, tech:i18n.tr.businessCardsTech, alt:"TODO(owner): onaylanmış BusinessCards ürün ekran görüntüsü"},
+    {id:"marketplace-integrations", label:i18n.tr.marketplaceLabel, name:i18n.tr.marketplaceName, copy:i18n.tr.marketplaceCopy, core:[i18n.tr.marketplaceCore1,i18n.tr.marketplaceCore2,i18n.tr.marketplaceCore3], demo:i18n.tr.marketplaceDemo, subject:i18n.tr.marketplaceSubject, tech:"", screenshot:false, alt:""}
   ] %}
   {% for product in products %}
   <article class="product-detail" id="{{ product.id }}">
     <div class="product-detail-top"><span>{{ i18n.tr.productLabel }} · {{ loop.index }}</span><b>{{ product.label }}</b></div>
     <h2>{{ product.name }}</h2><p>{{ product.copy }}</p>
+    {% if product.screenshot != false %}
     <figure class="product-screenshot">
       {% if product.id == "itsm" %}
       <img src="../assets/mer-itsm-dashboard.png" width="1706" height="930" loading="lazy" alt="{{ product.alt }}">
@@ -48,9 +50,10 @@ permalink: "/tr/products.html"
       <img src="../assets/TODO-owner-screenshot-placeholder.svg" width="960" height="540" loading="lazy" alt="{{ product.alt }}">
       {% endif %}
     </figure>
+    {% endif %}
     <h3>{{ i18n.tr.coreAreas }}</h3><ul>{% for item in product.core %}<li>{{ item }}</li>{% endfor %}</ul>
     <a class="button button-primary product-demo-button" href="mailto:{{ site.email }}?subject={{ product.subject | urlencode }}">{{ product.demo }} <span aria-hidden="true">→</span></a>
-    <p class="tech-line">{{ product.tech }}</p>
+    {% if product.tech %}<p class="tech-line">{{ product.tech }}</p>{% endif %}
   </article>
   {% endfor %}
 </div></section>

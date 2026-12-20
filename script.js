@@ -63,12 +63,16 @@ if (form) {
     ? {
         required: "Lütfen tüm zorunlu alanları doldurun.",
         success: "Talebiniz başarıyla gönderildi.",
-        error: "Talebiniz gönderilemedi. Lütfen info@mersoftware.com.tr adresine e-posta gönderin."
+        test: "Bu test sürümünde e-posta gönderimi aktif değildir. Lütfen info@mersoftware.com.tr adresine e-posta gönderin.",
+        error: "Talebiniz gönderilemedi. Lütfen tekrar deneyin veya info@mersoftware.com.tr adresine e-posta gönderin.",
+        retry: "Gönderim alınamadı. Lütfen tekrar deneyin."
       }
     : {
         required: "Please complete all required fields.",
         success: "Your inquiry was submitted successfully.",
-        error: "Your inquiry could not be submitted. Please email info@mersoftware.com.tr instead."
+        test: "Email delivery is not active in this test deployment. Please email info@mersoftware.com.tr instead.",
+        error: "Your inquiry could not be submitted. Please retry or email info@mersoftware.com.tr instead.",
+        retry: "Submission could not be completed. Please retry."
       };
 
   form.querySelectorAll("input, textarea").forEach((field) => {
@@ -98,12 +102,36 @@ if (form) {
       return;
     }
 
+    const hostname = window.location.hostname.toLowerCase();
+    const isTestDeployment =
+      hostname === "localhost" ||
+      hostname === "127.0.0.1" ||
+      hostname.endsWith(".github.io");
+    if (isTestDeployment) {
+      status.className = "form-status form-status-test";
+      status.textContent = messages.test;
+      submitButton.disabled = false;
+      return;
+    }
+
     const submitButton = form.querySelector('button[type="submit"]');
     submitButton.disabled = true;
     const data = Object.fromEntries(new FormData(form).entries());
+    data.lang = isTurkish ? "tr" : "en";
     try {
+      const csrfResponse = await fetch(endpoint + "?action=csrf", {
+        method: "GET",
+        credentials: "same-origin",
+        headers: { "Accept": "application/json" }
+      });
+      if (!csrfResponse.ok) throw new Error("CSRF request failed");
+      const csrfData = await csrfResponse.json();
+      if (!csrfData.csrfToken) throw new Error("CSRF token missing");
+      data.csrfToken = csrfData.csrfToken;
+
       const response = await fetch(endpoint, {
         method: "POST",
+        credentials: "same-origin",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
         body: JSON.stringify(data)
       });

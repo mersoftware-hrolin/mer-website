@@ -30,7 +30,7 @@ permalink: "/products.html"
   {% set products = [
     {id:"itsm", label:"ITSM", name:"ITSM", copy:i18n.en.product1Copy, core:[i18n.en.itTaskTracking,i18n.en.itChanges,i18n.en.itApprovals,i18n.en.itChat], demo:i18n.en.itDemo, subject:i18n.en.itSubject, tech:i18n.en.itTech, alt:"ITSM dashboard showing open tasks, SLA violations, pending approvals and resolved tasks"},
     {id:"inventory", label:i18n.en.inventoryLabel, name:i18n.en.inventoryName, copy:i18n.en.inventoryCopy, core:[i18n.en.inventoryCore1,i18n.en.inventoryCore2,i18n.en.inventoryCore3,i18n.en.inventoryCore4], demo:i18n.en.inventoryDemo, subject:i18n.en.inventorySubject, tech:i18n.en.inventoryTech, alt:"Order and Inventory Management dashboard showing total products, low-stock alerts, today's sales and monthly sales"},
-    {id:"workshop", label:i18n.en.workshopLabel, name:i18n.en.workshopName, copy:i18n.en.workshopSubtitle + " — " + i18n.en.workshopCopy, core:[i18n.en.workshopCore1,i18n.en.workshopCore2,i18n.en.workshopCore3,i18n.en.workshopCore4], demo:i18n.en.workshopDemo, subject:i18n.en.workshopSubject, tech:i18n.en.workshopTech, alt:"TODO(owner): approved Collectra3D product screenshot"},
+    {id:"workshop", label:i18n.en.workshopLabel, name:i18n.en.workshopName, copy:i18n.en.workshopSubtitle + " — " + i18n.en.workshopCopy, core:[i18n.en.workshopCore1,i18n.en.workshopCore2,i18n.en.workshopCore3,i18n.en.workshopCore4], demo:i18n.en.workshopDemo, subject:i18n.en.workshopSubject, tech:i18n.en.workshopTech, alt:"Collectra3D dashboard showing stock status, production totals and current manufacturing overview"},
     {id:"bulut", label:i18n.en.bulutLabel, name:i18n.en.bulutName, copy:i18n.en.bulutCopy, core:[i18n.en.bulutCore1,i18n.en.bulutCore2,i18n.en.bulutCore3], demo:i18n.en.bulutDemo, subject:i18n.en.bulutSubject, tech:i18n.en.bulutTech, alt:"TODO(owner): approved Bulut Tahsilat Integration product screenshot"},
     {id:"continuous-improvement", label:i18n.en.improvementLabel, name:i18n.en.improvementName, copy:i18n.en.improvementCopy, core:[i18n.en.improvementCore1,i18n.en.improvementCore2,i18n.en.improvementCore3,i18n.en.improvementCore4], demo:i18n.en.improvementDemo, subject:i18n.en.improvementSubject, tech:i18n.en.improvementTech, alt:"TODO(owner): approved Continuous Improvement product screenshot"},
     {id:"businesscards", label:i18n.en.businessCardsLabel, name:i18n.en.businessCardsName, copy:i18n.en.businessCardsCopy, core:[i18n.en.businessCardsCore1,i18n.en.businessCardsCore2,i18n.en.businessCardsCore3,i18n.en.businessCardsCore4], demo:i18n.en.businessCardsDemo, subject:i18n.en.businessCardsSubject, tech:i18n.en.businessCardsTech, alt:"TODO(owner): approved BusinessCards product screenshot"}
@@ -45,6 +45,8 @@ permalink: "/products.html"
       <img src="./assets/mer-itsm-dashboard.png" width="1706" height="930" loading="lazy" alt="{{ product.alt }}">
       {% elif product.id == "inventory" %}
       <img src="./assets/mer-inventory-dashboard.png" width="1597" height="538" loading="lazy" alt="{{ product.alt }}">
+      {% elif product.id == "workshop" %}
+      <img src="./assets/collectra3d-dashboard.png" width="1911" height="894" loading="lazy" alt="{{ product.alt }}">
       {% else %}
       <img src="./assets/TODO-owner-screenshot-placeholder.svg" width="960" height="540" loading="lazy" alt="{{ product.alt }}">
       {% endif %}

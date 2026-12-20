@@ -1,0 +1,159 @@
+---
+layout: base.njk
+lang: en
+pageKey: home
+isHome: true
+basePath: "."
+homePath: "./"
+homeHref: "./"
+aboutHref: "./#about"
+partnershipsHref: "./#partnerships"
+privacyHref: "./privacy.html"
+productsHref: "./products.html"
+servicesHref: "./services.html"
+contactHref: "./#contact"
+productsPath: "./products.html"
+servicesPath: "./services.html"
+enSwitchHref: "./"
+trSwitchHref: "./tr/"
+title: "MER Software | IFS ERP Consulting & Business Applications — merge. extend. refine."
+description: "MER Software: IFS ERP integration and customization. Merge, extend, refine."
+canonical: "https://mersoftware-hrolin.github.io/mer-website/"
+enPath: "/"
+trPath: "/tr/"
+legacyRedirect: true
+trRedirect: "./tr/"
+jsonLd:
+  "@context": "https://schema.org"
+  "@type": "ProfessionalService"
+  name: "MER Software"
+  url: "https://mersoftware-hrolin.github.io/mer-website/"
+  logo: "https://mersoftware-hrolin.github.io/mer-website/assets/mer-software-logo-koyu-zemin.svg"
+  email: "info@mersoftware.com.tr"
+  foundingDate: "2020"
+  areaServed: "TR"
+  knowsAbout:
+    - "IFS ERP"
+    - "IFS Cloud"
+    - "Systems integration"
+permalink: "/index.html"
+---
+<section class="hero" id="home">
+  <div class="hero-grid container">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span><span>{{ i18n.en.heroEyebrow }}</span></p>
+      <h1>{{ i18n.en.heroTitlePrefix }} <em>{{ i18n.en.heroTitleAccent }}</em></h1>
+      <p class="hero-lede">{{ i18n.en.heroDescription }}</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="mailto:{{ site.email }}?subject={{ i18n.en.ifsSubject | urlencode }}">{{ i18n.en.heroPrimary }} <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="./products.html">{{ i18n.en.heroSecondary }} <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-label="{{ i18n.en.heroVisual }}">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="system-card">
+        <div class="card-top"><span class="status-dot"></span><span>MER / PLATFORM</span><span class="live">{{ i18n.en.live }}</span></div>
+        <div class="dashboard-grid">
+          <div class="metric-card"><span>{{ i18n.en.delivery }}</span><strong>{{ i18n.en.stable }}</strong><div class="mini-chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="metric-card"><span>{{ i18n.en.system }}</span><strong>{{ i18n.en.connected }}</strong><div class="nodes" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+        </div>
+        <div class="code-line"><b>01</b><span></span><i></i></div><div class="code-line"><b>02</b><span></span><i></i></div>
+      </div>
+      <div class="float-badge badge-one"><span>✓</span> {{ i18n.en.qualityBuilt }}</div>
+      <div class="float-badge badge-two"><span>↗</span> {{ i18n.en.readyScale }}</div>
+    </div>
+  </div>
+</section>
+
+<section class="trust-strip" aria-label="{{ i18n.en.expertiseAria }}">
+  <div class="container trust-grid">
+    <span>{{ i18n.en.expertise }}</span>
+    <div><b>01</b> {{ i18n.en.expertise1 }}</div>
+    <div><b>02</b> {{ i18n.en.expertise2 }}</div>
+    <div><b>03</b> {{ i18n.en.expertise3 }}</div>
+    <div><b>04</b> {{ i18n.en.expertise4 }}</div>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="container split-layout">
+    <div><p class="section-kicker">{{ i18n.en.aboutKicker }}</p><h2>{{ i18n.en.aboutTitle }}</h2></div>
+    <div class="section-copy">
+      <p>{{ i18n.en.aboutP1 }}</p><p>{{ i18n.en.aboutP2 }}</p>
+      <a class="text-link dark" href="#contact">{{ i18n.en.talkToUs }} <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <div class="container values-grid">
+    <article><span class="value-number">01</span><h3>{{ i18n.en.value1Title }}</h3><p>{{ i18n.en.value1Copy }}</p></article>
+    <article><span class="value-number">02</span><h3>{{ i18n.en.value2Title }}</h3><p>{{ i18n.en.value2Copy }}</p></article>
+    <article><span class="value-number">03</span><h3>{{ i18n.en.value3Title }}</h3><p>{{ i18n.en.value3Copy }}</p></article>
+  </div>
+</section>
+
+<section class="section mer-meaning" aria-labelledby="mer-meaning-title">
+  <div class="container">
+    <h2 id="mer-meaning-title">{{ i18n.en.merMeaningTitle }}</h2>
+    <p class="mer-meaning-intro">{{ i18n.en.merMeaningIntro }}</p>
+    <div class="mer-card-grid" aria-hidden="false">
+      <article><strong>M</strong><h3>{{ i18n.en.merMergeTitle }}</h3><p>{{ i18n.en.merMergeText }}</p></article>
+      <article><strong>E</strong><h3>{{ i18n.en.merExtendTitle }}</h3><p>{{ i18n.en.merExtendText }}</p></article>
+      <article><strong>R</strong><h3>{{ i18n.en.merRefineTitle }}</h3><p>{{ i18n.en.merRefineText }}</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section partnerships" id="partnerships">
+  <div class="container">
+    <p class="section-kicker">{{ i18n.en.partnershipsKicker }}</p>
+    <h2>{{ i18n.en.partnershipsTitle }}</h2>
+    <div class="partner-grid">
+      <article>
+        <div><h3>{{ i18n.en.allroundLabel }}</h3><p>{{ i18n.en.allroundPartner }}</p></div>
+      </article>
+      <article>
+        <div><h3>{{ i18n.en.microsoftLabel }}</h3><p>{{ i18n.en.microsoftPartner }}</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section solutions-preview">
+  <div class="container solutions-preview-layout">
+    <article><p class="section-kicker">{{ i18n.en.productsKicker }}</p><h2>{{ i18n.en.productsTitlePrefix }} <em>{{ i18n.en.productsTitleAccent }}</em></h2><a class="text-link dark" href="./products.html">{{ i18n.en.productsLink }} <span aria-hidden="true">→</span></a></article>
+    <article><p class="section-kicker">{{ i18n.en.servicesKicker }}</p><h2>{{ i18n.en.servicesTitlePrefix }}<br><em>{{ i18n.en.servicesTitleAccent }}</em></h2><p>{{ i18n.en.servicesSummary }}</p><a class="text-link dark" href="./services.html">{{ i18n.en.servicesLink }} <span aria-hidden="true">→</span></a></article>
+  </div>
+</section>
+
+<section class="section selected-projects" hidden>
+  <!-- TODO(owner): hidden until approved anonymized IFS case studies are supplied. -->
+</section>
+
+<section class="section contact" id="contact">
+  <div class="container contact-layout">
+    <div class="contact-copy">
+      <p class="section-kicker">{{ i18n.en.contactKicker }}</p>
+      <h2>{{ i18n.en.contactTitlePrefix }}<br><em>{{ i18n.en.contactTitleAccent }}</em></h2>
+      <p>{{ i18n.en.contactCopy }}</p>
+      <div class="contact-details">
+        <div><span>{{ i18n.en.emailLabel }}</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+        <div><span>{{ i18n.en.phoneLabel }}</span><a href="tel:+905382579918">{{ site.phone }}</a></div>
+        <div><span>{{ i18n.en.addressLabel }}</span><p>{{ site.address }}</p></div>
+        <div><span>{{ i18n.en.linkedinLabel }}</span><a href="{{ site.linkedin }}" rel="noopener noreferrer" target="_blank">{{ site.linkedin }}</a></div>
+      </div>
+    </div>
+    <form class="contact-form" id="contact-form" novalidate data-form-endpoint="{{ site.formEndpoint }}">
+      <!-- TODO(owner): replace formEndpoint in src/_data/site.json with the hosted form endpoint. -->
+      <p class="email-form-heading">{{ i18n.en.emailHeading }}</p>
+      <div class="form-row">
+        <label>{{ i18n.en.formName }}<input type="text" name="name" autocomplete="name" required></label>
+        <label>{{ i18n.en.formCompany }}<input type="text" name="company" autocomplete="organization"></label>
+      </div>
+      <label>{{ i18n.en.formEmail }}<input type="email" name="email" autocomplete="email" required></label>
+      <label>{{ i18n.en.formMessage }}<textarea name="message" rows="5" required></textarea></label>
+      <input type="text" name="companyWebsite" tabindex="-1" autocomplete="off" class="honeypot" aria-hidden="true">
+      <p class="form-privacy-note">We use the information you provide to review and respond to your inquiry. For details, please read our <a href="./privacy.html">Website Visitor and Contact Privacy Notice</a>.</p>
+      <button class="button button-primary" type="submit">{{ i18n.en.formSubmit }} <span aria-hidden="true">→</span></button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>

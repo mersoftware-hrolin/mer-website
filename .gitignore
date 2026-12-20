@@ -424,3 +424,10 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# MER Software server configuration and secrets
+api/contact.env
+api/config.local.php
+
+# Eleventy build output
+_site/

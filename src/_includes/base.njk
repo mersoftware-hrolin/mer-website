@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="{{ lang }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ description }}">
+    <title>{{ title }}</title>
+    <link rel="canonical" href="{{ canonical }}">
+    <link rel="alternate" hreflang="en" href="{{ site.url }}{{ enPath }}">
+    <link rel="alternate" hreflang="tr" href="{{ site.url }}{{ trPath }}">
+    <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ enPath }}">
+    <link rel="icon" type="image/svg+xml" href="{{ basePath }}/assets/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ basePath }}/assets/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ basePath }}/assets/apple-touch-icon.png">
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ description }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ canonical }}">
+    <meta property="og:image" content="{{ site.url }}/assets/og-image.png">
+    <meta property="og:locale" content="{{ lang == 'tr' and 'tr_TR' or 'en_US' }}">
+    <meta property="og:locale:alternate" content="{{ lang == 'tr' and 'en_US' or 'tr_TR' }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ title }}">
+    <meta name="twitter:description" content="{{ description }}">
+    <meta name="twitter:image" content="{{ site.url }}/assets/og-image.png">
+    <link rel="preload" href="{{ basePath }}/fonts/dm-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ basePath }}/fonts/manrope-700.woff2" as="font" type="font/woff2" crossorigin>
+    {% if lang == "en" and legacyRedirect %}
+    <script>
+      if (new URLSearchParams(location.search).get("lang") === "tr") {
+        location.replace({{ trRedirect | dump | safe }} + location.hash);
+      }
+    </script>
+    {% endif %}
+    {% if jsonLd %}
+    <script type="application/ld+json">
+      {{ jsonLd | dump | safe }}
+    </script>
+    {% endif %}
+    <link rel="stylesheet" href="{{ basePath }}/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{{ i18n[lang].skipLink }}</a>
+    <header class="site-header{% if not isHome %} inner-header{% endif %}" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="{{ homeHref }}" aria-label="{{ i18n[lang].brandHome }}">
+          <img class="brand-logo" src="{{ basePath }}/assets/mer-software-logo-koyu-zemin.svg" width="404" height="128" alt="" />
+          <span class="brand-slogan">{{ i18n[lang].brandSlogan }}</span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation" data-i18n-aria="menuToggle" aria-label="{{ i18n[lang].menuToggle }}">
+          <span class="sr-only">{{ i18n[lang].menuToggle }}</span><span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" id="main-navigation" aria-label="{{ i18n[lang].mainNavigation }}">
+          <a href="{{ homeHref }}#home" {% if pageKey == "home" %}class="active"{% endif %}>{{ i18n[lang].navHome }}</a>
+          <a href="{{ aboutHref }}" >{{ i18n[lang].navAbout }}</a>
+          <a href="{{ partnershipsHref }}">{{ i18n[lang].navPartnerships }}</a>
+          <a href="{{ productsHref }}" {% if pageKey == "products" %}class="active"{% endif %}>{{ i18n[lang].navProducts }}</a>
+          <a href="{{ servicesHref }}" {% if pageKey == "services" %}class="active"{% endif %}>{{ i18n[lang].navServices }}</a>
+          <a href="{{ contactHref }}" class="nav-cta">{{ i18n[lang].navContact }}</a>
+          <span class="language-switcher" aria-label="{{ i18n[lang].languageLabel }}">
+            <a class="language-option" href="{{ enSwitchHref }}" {% if lang == "en" %}aria-pressed="true"{% else %}aria-pressed="false"{% endif %} aria-label="English" data-lang-switch="en">EN</a>
+            <a class="language-option" href="{{ trSwitchHref }}" {% if lang == "tr" %}aria-pressed="true"{% else %}aria-pressed="false"{% endif %} aria-label="Türkçe" data-lang-switch="tr">TR</a>
+          </span>
+        </nav>
+      </div>
+    </header>
+    <main id="main">{{ content | safe }}</main>
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand footer-brand" href="{{ homeHref }}" aria-label="{{ i18n[lang].brandHome }}">
+          <img class="brand-logo" src="{{ basePath }}/assets/mer-software-logo-koyu-zemin.svg" width="404" height="128" alt="" />
+          <span class="brand-slogan">{{ i18n[lang].brandSlogan }}</span>
+        </a>
+        <nav aria-label="{{ i18n[lang].footerNavigation }}">
+          <a href="{{ aboutHref }}">{{ i18n[lang].footerAbout }}</a>
+          <a href="{{ partnershipsHref }}">{{ i18n[lang].navPartnerships }}</a>
+          <a href="{{ productsHref }}">{{ i18n[lang].navProducts }}</a>
+          <a href="{{ servicesHref }}">{{ i18n[lang].navServices }}</a>
+          <a href="{{ contactHref }}">{{ i18n[lang].footerContact }}</a>
+          <a href="{{ privacyHref }}">{{ i18n[lang].kvkkTitle }}</a>
+        </nav>
+        <a class="back-top" href="#top" aria-label="{{ i18n[lang].backToTop }}">↑</a>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> {{ i18n[lang].copyright }}</p>
+        <address>
+          <span>{{ i18n[lang].emailLabel }}: <a href="mailto:{{ site.email }}">{{ site.email }}</a></span>
+          <span>{{ i18n[lang].phoneLabel }}: <a href="tel:+905382579918">{{ site.phone }}</a></span>
+          <span>{{ i18n[lang].addressLabel }}: {{ site.address }}</span>
+          <span>{{ i18n[lang].linkedinLabel }}: <a href="{{ site.linkedin }}" rel="noopener noreferrer" target="_blank">{{ site.linkedin }}</a></span>
+          <span>{{ i18n[lang].legalName }}</span>
+          {% if site.registration %}<span>{{ site.registration }}</span>{% endif %}
+        </address>
+      </div>
+    </footer>
+    <script src="{{ basePath }}/script.js"></script>
+  </body>
+</html>

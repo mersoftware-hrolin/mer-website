@@ -1,0 +1,60 @@
+---
+layout: base.njk
+lang: tr
+pageKey: products
+isHome: false
+basePath: ".."
+homePath: "../"
+homeHref: "../"
+aboutHref: "../#about"
+partnershipsHref: "../#partnerships"
+productsHref: "./"
+servicesHref: "./services.html"
+contactHref: "../#contact"
+privacyHref: "./privacy.html"
+productsPath: "./"
+servicesPath: "./services.html"
+enSwitchHref: "../products.html"
+trSwitchHref: "./products.html"
+title: "Hazır Ürünler | MER Software — merge. extend. refine."
+description: "MER Software IFS ve iş uygulamaları için hazır ürünler. Merge, extend, refine."
+canonical: "https://mersoftware-hrolin.github.io/mer-website/tr/products.html"
+enPath: "/products.html"
+trPath: "/tr/products.html"
+permalink: "/tr/products.html"
+---
+<section class="inner-hero products-hero"><div class="container"><p class="eyebrow"><span></span><span>{{ i18n.tr.productsHeroEyebrow }}</span></p><h1>{{ i18n.tr.productsHeroTitlePrefix }} <em>{{ i18n.tr.productsHeroTitleAccent }}</em></h1><p>{{ i18n.tr.productsHeroCopy }}</p></div></section>
+<section class="detail-page"><div class="container product-detail-grid">
+  {% set products = [
+    {id:"itsm", label:"ITSM", name:"ITSM", copy:i18n.tr.product1Copy, core:[i18n.tr.itTaskTracking,i18n.tr.itChanges,i18n.tr.itApprovals,i18n.tr.itChat], demo:i18n.tr.itDemo, subject:i18n.tr.itSubject, tech:i18n.tr.itTech, alt:"Açık görevler, SLA ihlalleri, bekleyen onaylar ve çözülen görevleri gösteren ITSM panosu"},
+    {id:"inventory", label:i18n.tr.inventoryLabel, name:i18n.tr.inventoryName, copy:i18n.tr.inventoryCopy, core:[i18n.tr.inventoryCore1,i18n.tr.inventoryCore2,i18n.tr.inventoryCore3,i18n.tr.inventoryCore4], demo:i18n.tr.inventoryDemo, subject:i18n.tr.inventorySubject, tech:i18n.tr.inventoryTech, alt:"Sipariş ve Envanter Yönetimi panosu; toplam ürün, düşük stok uyarıları, bugünkü satışlar ve aylık satışlar"},
+    {id:"workshop", label:i18n.tr.workshopLabel, name:i18n.tr.workshopName, copy:i18n.tr.workshopSubtitle + " — " + i18n.tr.workshopCopy, core:[i18n.tr.workshopCore1,i18n.tr.workshopCore2,i18n.tr.workshopCore3,i18n.tr.workshopCore4], demo:i18n.tr.workshopDemo, subject:i18n.tr.workshopSubject, tech:i18n.tr.workshopTech, alt:"Stok durumu, üretim toplamları ve güncel üretim görünümünü gösteren Collectra3D panosu"},
+    {id:"bulut", label:i18n.tr.bulutLabel, name:i18n.tr.bulutName, copy:i18n.tr.bulutCopy, core:[i18n.tr.bulutCore1,i18n.tr.bulutCore2,i18n.tr.bulutCore3], demo:i18n.tr.bulutDemo, subject:i18n.tr.bulutSubject, tech:i18n.tr.bulutTech, alt:"TODO(owner): onaylanmış Bulut Tahsilat Entegrasyonu ürün ekran görüntüsü"},
+    {id:"continuous-improvement", label:i18n.tr.improvementLabel, name:i18n.tr.improvementName, copy:i18n.tr.improvementCopy, core:[i18n.tr.improvementCore1,i18n.tr.improvementCore2,i18n.tr.improvementCore3,i18n.tr.improvementCore4], demo:i18n.tr.improvementDemo, subject:i18n.tr.improvementSubject, tech:i18n.tr.improvementTech, alt:"TODO(owner): onaylanmış Sürekli İyileştirme ürün ekran görüntüsü"},
+    {id:"businesscards", label:i18n.tr.businessCardsLabel, name:i18n.tr.businessCardsName, copy:i18n.tr.businessCardsCopy, core:[i18n.tr.businessCardsCore1,i18n.tr.businessCardsCore2,i18n.tr.businessCardsCore3,i18n.tr.businessCardsCore4], demo:i18n.tr.businessCardsDemo, subject:i18n.tr.businessCardsSubject, tech:i18n.tr.businessCardsTech, alt:"TODO(owner): onaylanmış BusinessCards ürün ekran görüntüsü"},
+    {id:"marketplace-integrations", label:i18n.tr.marketplaceLabel, name:i18n.tr.marketplaceName, copy:i18n.tr.marketplaceCopy, core:[i18n.tr.marketplaceCore1,i18n.tr.marketplaceCore2,i18n.tr.marketplaceCore3], demo:i18n.tr.marketplaceDemo, subject:i18n.tr.marketplaceSubject, tech:"", screenshot:false, alt:""}
+  ] %}
+  {% for product in products %}
+  <article class="product-detail" id="{{ product.id }}">
+    <div class="product-detail-top"><span>{{ i18n.tr.productLabel }} · {{ loop.index }}</span><b>{{ product.label }}</b></div>
+    <h2>{{ product.name }}</h2><p>{{ product.copy }}</p>
+    {% if product.screenshot != false %}
+    <figure class="product-screenshot">
+      {% if product.id == "itsm" %}
+      <img src="../assets/mer-itsm-dashboard.png" width="1706" height="930" loading="lazy" alt="{{ product.alt }}">
+      {% elif product.id == "inventory" %}
+      <img src="../assets/mer-inventory-dashboard.png" width="1597" height="538" loading="lazy" alt="{{ product.alt }}">
+      {% elif product.id == "workshop" %}
+      <img src="../assets/collectra3d-dashboard.png" width="1911" height="894" loading="lazy" alt="{{ product.alt }}">
+      {% else %}
+      <img src="../assets/TODO-owner-screenshot-placeholder.svg" width="960" height="540" loading="lazy" alt="{{ product.alt }}">
+      {% endif %}
+    </figure>
+    {% endif %}
+    <h3>{{ i18n.tr.coreAreas }}</h3><ul>{% for item in product.core %}<li>{{ item }}</li>{% endfor %}</ul>
+    <a class="button button-primary product-demo-button" href="mailto:{{ site.email }}?subject={{ product.subject | urlencode }}">{{ product.demo }} <span aria-hidden="true">→</span></a>
+    {% if product.tech %}<p class="tech-line">{{ product.tech }}</p>{% endif %}
+  </article>
+  {% endfor %}
+</div></section>
+<section class="detail-cta"><div class="container"><p class="section-kicker">{{ i18n.tr.productInquiry }}</p><h2>{{ i18n.tr.productInquiryTitlePrefix }}<br><em>{{ i18n.tr.productInquiryTitleAccent }}</em></h2><a class="button button-primary" href="./#contact">{{ i18n.tr.productInquiryLink }} <span aria-hidden="true">→</span></a></div></section>

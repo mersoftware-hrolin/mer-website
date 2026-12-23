@@ -16,8 +16,8 @@ productsPath: "./products.html"
 servicesPath: "./services.html"
 enSwitchHref: "./"
 trSwitchHref: "./tr/"
-title: "MER Software | IFS ERP Consulting & Business Applications — master. empower. refine."
-description: "MER Software: IFS ERP integration and customization. Master, empower, refine."
+title: "MER Software | Digital solutions for business challenges — master. empower. refine."
+description: "MER Software develops digital solutions, business applications, integrations and IFS ERP consulting for practical business operations."
 canonical: "https://mersoftware-hrolin.github.io/mer-website/"
 enPath: "/"
 trPath: "/tr/"
@@ -42,7 +42,7 @@ permalink: "/index.html"
   <div class="hero-grid container">
     <div class="hero-copy">
       <p class="eyebrow"><span></span><span>{{ i18n.en.heroEyebrow }}</span></p>
-      <h1>{{ i18n.en.heroTitlePrefix }} <em>{{ i18n.en.heroTitleAccent }}</em></h1>
+      <h1>{{ i18n.en.heroTitlePrefix }}{% if i18n.en.heroTitleAccent %} <em>{{ i18n.en.heroTitleAccent }}</em>{% endif %}</h1>
       <p class="hero-lede">{{ i18n.en.heroDescription }}</p>
       <div class="hero-actions">
         <a class="button button-primary" href="mailto:{{ site.email }}?subject={{ i18n.en.ifsSubject | urlencode }}">{{ i18n.en.heroPrimary }} <span aria-hidden="true">→</span></a>

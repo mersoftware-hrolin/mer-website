@@ -59,11 +59,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green-bright); 
 .brand > span:last-child span { font-weight: 600; opacity: .72; }
 .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.3); border-radius: 50%; }
 .brand-mark svg { width: 28px; fill: none; stroke: currentColor; stroke-width: 1.8; }
-.brand-logo { width: 170px; max-width: 170px; height: auto; display: block; object-fit: contain; }
-.footer-brand .brand-logo { width: 170px; }
+.brand-logo { width: 250px; max-width: 250px; height: auto; display: block; object-fit: contain; }
+.footer-brand .brand-logo { width: 250px; }
 .brand { flex-direction: column; align-items: flex-start; gap: 3px; }
-.brand-slogan { display: block; color: #b7d7cc; font-family: "DM Sans", sans-serif; font-size: 10px; line-height: 1.2; letter-spacing: 1.2px; white-space: nowrap; }
-.footer-brand .brand-slogan { color: #91a9a1; font-size: 9px; }
 .main-nav { display: flex; align-items: center; gap: 34px; font-size: 14px; font-weight: 600; }
 .main-nav a { opacity: .82; transition: .2s; }
 .main-nav a:hover, .main-nav a.active { opacity: 1; }

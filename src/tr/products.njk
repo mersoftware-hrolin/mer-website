@@ -38,19 +38,6 @@ permalink: "/tr/products.html"
   <article class="product-detail" id="{{ product.id }}">
     <div class="product-detail-top"><span>{{ i18n.tr.productLabel }} · {{ loop.index }}</span><b>{{ product.label }}</b></div>
     <h2>{{ product.name }}</h2><p>{{ product.copy }}</p>
-    {% if product.screenshot != false %}
-    <figure class="product-screenshot">
-      {% if product.id == "itsm" %}
-      <img src="../assets/mer-itsm-dashboard.png" width="1706" height="930" loading="lazy" alt="{{ product.alt }}">
-      {% elif product.id == "inventory" %}
-      <img src="../assets/mer-inventory-dashboard.png" width="1597" height="538" loading="lazy" alt="{{ product.alt }}">
-      {% elif product.id == "workshop" %}
-      <img src="../assets/collectra3d-dashboard.png" width="1911" height="894" loading="lazy" alt="{{ product.alt }}">
-      {% else %}
-      <img src="../assets/TODO-owner-screenshot-placeholder.svg" width="960" height="540" loading="lazy" alt="{{ product.alt }}">
-      {% endif %}
-    </figure>
-    {% endif %}
     <h3>{{ i18n.tr.coreAreas }}</h3><ul>{% for item in product.core %}<li>{{ item }}</li>{% endfor %}</ul>
     <a class="button button-primary product-demo-button" href="mailto:{{ site.email }}?subject={{ product.subject | urlencode }}">{{ product.demo }} <span aria-hidden="true">→</span></a>
     {% if product.tech %}<p class="tech-line">{{ product.tech }}</p>{% endif %}

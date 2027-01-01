@@ -7,7 +7,7 @@ basePath: "."
 homePath: "./"
 homeHref: "./"
 aboutHref: "./#about"
-partnershipsHref: "./#partnerships"
+partnershipsHref: "./partners.html"
 privacyHref: "./privacy.html"
 productsHref: "./products.html"
 servicesHref: "./services.html"
@@ -106,14 +106,8 @@ permalink: "/index.html"
   <div class="container">
     <p class="section-kicker">{{ i18n.en.partnershipsKicker }}</p>
     <h2>{{ i18n.en.partnershipsTitle }}</h2>
-    <div class="partner-grid">
-      <article>
-        <div><h3>{{ i18n.en.allroundLabel }}</h3><p>{{ i18n.en.allroundPartner }}</p></div>
-      </article>
-      <article>
-        <div><h3>{{ i18n.en.microsoftLabel }}</h3><p>{{ i18n.en.microsoftPartner }}</p></div>
-      </article>
-    </div>
+    <p>{{ i18n.en.partnersTeaser }}</p>
+    <a class="text-link dark" href="./partners.html">{{ i18n.en.partnersLink }} <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
